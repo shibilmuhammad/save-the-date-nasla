@@ -3,8 +3,8 @@
 Wedding Ceremony and Save the Date invitation for **Nasla & Shahabaz Khan**.
 
 ## Event Details
-- **Bride**: Nasla
-- **Groom**: Shahabaz Khan
+- **Bride**: Nasla (D/o Mr. Kuthubudheen T & Mrs. Rousiya, Granddaughter of Ahammed Kutty Master (Late), Thoombath House, Kurukka, Mammalipady, Edarikode)
+- **Groom**: Shahabaz Khan (S/o Mr. Abdu Hajji V & Mrs. Mahinoor T, Grandson of Kuttusa Hajji Vadakkan (Late), Vadakkan House, Changuvettykundu, Kottakkal)
 - **Date**: Monday, 28 December 2026
 - **Wedding Time**: 10:00 AM – 3:00 PM
 - **Venue**: Diamond Auditorium

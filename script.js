@@ -116,6 +116,9 @@ function initOpeningCover() {
   reopenOpeningCover = () => {
     isCoverActive = true;
     isDissolving = false;
+    if (typeof resetScrollReveals === 'function') {
+      resetScrollReveals();
+    }
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     document.documentElement.classList.add('cover-locked');
     document.body.classList.add('cover-locked');
@@ -136,6 +139,13 @@ function initOpeningCover() {
     // Trigger smooth CSS dissolve crossfade & celebratory petal shower
     openingCover.classList.add('dissolving');
     triggerPetalShower(22);
+
+    // Start observing viewport text animations as the opening cover dissolves
+    setTimeout(() => {
+      if (typeof startScrollRevealObserver === 'function') {
+        startScrollRevealObserver();
+      }
+    }, 260);
 
     // Softly start background music if not already playing
     if (bgAudio && musicBtn && bgAudio.paused) {
@@ -180,6 +190,9 @@ function initOpeningCover() {
 
     window.scrollTo(0, 0);
     isCoverActive = false;
+    if (typeof startScrollRevealObserver === 'function') {
+      startScrollRevealObserver();
+    }
   }
 
   // Trigger dissolve on click / tap anywhere on cover
@@ -436,29 +449,127 @@ function initPetalAnimation() {
 }
 
 /* ==========================================================================
-   3. SCROLL TRANSITIONS & FLORAL PARALLAX
+   3. SCROLL TEXT ANIMATIONS (TRIGGERED WHEN ELEMENTS REACH VIEWPORT)
    ========================================================================== */
+let startScrollRevealObserver = null;
+let resetScrollReveals = null;
+
 function initScrollTransitions() {
-  const animatedElements = document.querySelectorAll('.fade-in-up');
+  const revealSelector = [
+    '.bismillah-container',
+    '.bismillah-translation',
+    '.floral-ornament-divider',
+    '.details-top-ornament',
+    '.invitation-heading',
+    '.host-invitation-card',
+    '.invitation-text',
+    '.welcome-note-callout',
+    '.couple-blessing-wrapper',
+    '.section-eyebrow-pill',
+    '.couple-person',
+    '.couple-ampersand-divider',
+    '.couple-date-badge',
+    '.section-heading-serif',
+    '.section-subheading-tracked',
+    '.countdown-tile',
+    '.timeline-event-card',
+    '.scratch-card-wrapper',
+    '.auto-reveal-link',
+    '.event-title',
+    '.event-schedule',
+    '.venue-block',
+    '.location-card',
+    '.closing-dua-box',
+    '.details-actions-group',
+    '.nikah-footer-signature',
+    '.scroll-indicator'
+  ].join(', ');
 
-  const observerOptions = {
-    root: null,
-    rootMargin: '120px 0px 120px 0px',
-    threshold: 0.1
-  };
+  const headingSelectors = new Set([
+    'invitation-heading',
+    'section-heading-serif',
+    'event-title'
+  ]);
+  const scaleSelectors = new Set([
+    'host-invitation-card',
+    'countdown-tile',
+    'timeline-event-card',
+    'scratch-card-wrapper',
+    'location-card',
+    'floral-ornament-divider',
+    'details-top-ornament'
+  ]);
 
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        obs.unobserve(entry.target);
+  const revealTargets = Array.from(document.querySelectorAll(revealSelector));
+  if (!revealTargets.length) return;
+
+  // Assign staggered delays per section/group so consecutive lines cascade smoothly
+  document.querySelectorAll('.invitation-section').forEach((section) => {
+    const items = section.querySelectorAll(revealSelector);
+    items.forEach((el, idx) => {
+      el.classList.add('scroll-reveal');
+
+      for (const cls of headingSelectors) {
+        if (el.classList.contains(cls)) el.classList.add('reveal-heading');
+      }
+      for (const cls of scaleSelectors) {
+        if (el.classList.contains(cls)) el.classList.add('reveal-scale');
+      }
+
+      // Small stagger for sibling countdown tiles; otherwise modest cascading delay
+      const delay = el.classList.contains('countdown-tile')
+        ? (idx % 4) * 90
+        : Math.min(idx * 55, 220);
+      el.style.setProperty('--reveal-delay', `${delay}ms`);
+    });
+  });
+
+  document.documentElement.classList.add('js-scroll-ready');
+
+  let observer = null;
+
+  function createAndObserve() {
+    if (observer) {
+      observer.disconnect();
+    }
+
+    if (!('IntersectionObserver' in window)) {
+      revealTargets.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+
+    observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '0px 0px -36px 0px',
+      threshold: 0.12
+    });
+
+    revealTargets.forEach((el) => {
+      if (!el.classList.contains('is-visible')) {
+        observer.observe(el);
       }
     });
-  }, observerOptions);
+  }
 
-  animatedElements.forEach((el) => {
-    observer.observe(el);
-  });
+  startScrollRevealObserver = () => {
+    createAndObserve();
+  };
+
+  resetScrollReveals = () => {
+    if (observer) {
+      observer.disconnect();
+    }
+    revealTargets.forEach((el) => {
+      el.classList.remove('is-visible');
+    });
+  };
 }
 
 /* ==========================================================================
