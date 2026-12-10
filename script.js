@@ -1,5 +1,5 @@
 /**
- * Nikah Ceremony — Nasla & Shahabaz Khan
+ * Wedding Ceremony — Nasla & Shahabaz Khan
  * Smooth Dissolve Opening Screen, Falling Burgundy Petals & Leaves, Background Audio & Calendar Integration
  */
 
@@ -827,8 +827,8 @@ function initCalendarAction() {
   if (!calendarBtn) return;
 
   calendarBtn.addEventListener('click', () => {
-    const title = "Nikah Ceremony: Nasla & Shahabaz Khan";
-    const description = "With hearts full of joy and gratitude, we cordially invite you to celebrate the Nikah Ceremony of Nasla & Shahabaz Khan.\\n\\nDate: Monday, 28 December 2026\\nTime: 10:00 AM - 3:00 PM\\nVenue: Diamond Auditorium, Puthuparambu\\nLocation: https://maps.app.goo.gl/NQZWzYXjLWhF5fy9A?g_st=ac";
+    const title = "Wedding Ceremony: Nasla & Shahabaz Khan";
+    const description = "With hearts full of joy and gratitude, we cordially invite you to celebrate the Wedding Ceremony of Nasla & Shahabaz Khan.\\n\\nDate: Monday, 28 December 2026\\nTime: 10:00 AM - 3:00 PM\\nVenue: Diamond Auditorium, Puthuparambu\\nLocation: https://maps.app.goo.gl/NQZWzYXjLWhF5fy9A?g_st=ac";
     const location = "Diamond Auditorium, Puthuparambu";
     
     // Date: 28 December 2026 from 10:00 AM to 3:00 PM IST (UTC+05:30) -> 04:30 to 09:30 UTC
@@ -838,11 +838,11 @@ function initCalendarAction() {
     const icsContent = [
       "BEGIN:VCALENDAR",
       "VERSION:2.0",
-      "PRODID:-//Nasla and Shahabaz Khan Nikah Ceremony//Invitation//EN",
+      "PRODID:-//Nasla and Shahabaz Khan Wedding Ceremony//Invitation//EN",
       "CALSCALE:GREGORIAN",
       "METHOD:PUBLISH",
       "BEGIN:VEVENT",
-      `UID:nikah-nasla-shahabaz-20261228@nikahceremony.com`,
+      `UID:wedding-nasla-shahabaz-20261228@weddingceremony.com`,
       `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").split(".")[0]}Z`,
       `DTSTART:${startDate}`,
       `DTEND:${endDate}`,
@@ -857,7 +857,7 @@ function initCalendarAction() {
     const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
     const link = document.createElement("a");
     link.href = window.URL.createObjectURL(blob);
-    link.setAttribute("download", "Nikah-Ceremony-Nasla-and-Shahabaz-Khan.ics");
+    link.setAttribute("download", "Wedding-Ceremony-Nasla-and-Shahabaz-Khan.ics");
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

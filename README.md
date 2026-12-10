@@ -1,6 +1,6 @@
 # save-the-date-nasla
 
-Nikah Ceremony and Save the Date invitation for **Nasla & Shahabaz Khan**.
+Wedding Ceremony and Save the Date invitation for **Nasla & Shahabaz Khan**.
 
 ## Event Details
 - **Bride**: Nasla
@@ -18,7 +18,7 @@ Nikah Ceremony and Save the Date invitation for **Nasla & Shahabaz Khan**.
 - Sacred Bismillah calligraphy, welcome dua callout, and Qur'anic marriage blessing (Surah Ar-Rum: 21).
 - Dedicated Bride & Groom celebration section (`Nasla & Shahabaz Khan`).
 - Live countdown timer counting down to **Monday, 28 December 2026 at 10:00 AM IST**.
-- Order of Celebrations wedding programme timeline (**Nikah Ceremony** & **Reception & Feast**).
+- Order of Celebrations wedding programme timeline (**Wedding Ceremony** & **Reception & Feast**).
 - Interactive champagne-gold foil **Scratch-to-Reveal** Save the Date card with auto-reveal button and celebratory petal shower.
 - Interactive venue card with Google Maps navigation (`Diamond Auditorium, Puthuparambu`).
 - One-click **Add to Calendar** (`.ics` download), **Share Invitation**, and **Replay Opening** actions.
