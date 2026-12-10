@@ -1,23 +1,26 @@
-# riya-arshad-save-the-date
+# save-the-date-nasla
 
-Nikah Ceremony and Save the Date invitation for **Riya N & Arshad AP**.
+Nikah Ceremony and Save the Date invitation for **Nasla & Shahabaz Khan**.
 
 ## Event Details
-- **Bride**: Riya N
-- **Groom**: Arshad AP
-- **Date**: Saturday, 19 December 2026
-- **Nikah Time**: 11:00 AM
-- **Venue**: City Auditorium
-- **Location**: [Google Maps Link](https://maps.app.goo.gl/ddZ5TCMYNeJ3gXcR6)
+- **Bride**: Nasla
+- **Groom**: Shahabaz Khan
+- **Date**: Monday, 28 December 2026
+- **Wedding Time**: 10:00 AM – 3:00 PM
+- **Venue**: Diamond Auditorium
+- **Address**: Diamond Auditorium, Puthuparambu
+- **Location**: [Google Maps Link](https://maps.app.goo.gl/NQZWzYXjLWhF5fy9A?g_st=ac)
 
 ## Features
-- Interactive opening cover with custom interlocking **R & A** monogram and typewriter Arabic marriage dua.
+- Interactive opening cover with custom interlocking **N & S** monogram and typewriter Arabic marriage dua.
 - Smooth crossfade dissolve transition between opening screen and invitation card.
 - Continuous falling burgundy rose petals and silver botanical leaves with dynamic scroll gusts.
-- Sacred Bismillah calligraphy and Qur'anic marriage blessing (Surah Ar-Rum: 21).
-- Dedicated Bride & Groom celebration section.
-- Interactive venue card with Google Maps navigation.
-- One-click "Add to Calendar" (.ics download).
+- Sacred Bismillah calligraphy, welcome dua callout, and Qur'anic marriage blessing (Surah Ar-Rum: 21).
+- Dedicated Bride & Groom celebration section (`Nasla & Shahabaz Khan`).
+- Live countdown timer counting down to **Monday, 28 December 2026 at 10:00 AM IST**.
+- Order of Celebrations wedding programme timeline (**Nikah Ceremony** & **Reception & Feast**).
+- Interactive champagne-gold foil **Scratch-to-Reveal** Save the Date card with auto-reveal button and celebratory petal shower.
+- Interactive venue card with Google Maps navigation (`Diamond Auditorium, Puthuparambu`).
+- One-click **Add to Calendar** (`.ics` download), **Share Invitation**, and **Replay Opening** actions.
 - Background audio with floating playback control and autoplay fallback.
 - Open Graph social preview card optimized for WhatsApp, iMessage, Instagram, and Facebook sharing.
-# save-the-date-nasla

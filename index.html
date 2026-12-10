@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" class="cover-locked">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Save the Date | Nikah Ceremony — Nasla &amp; Shahabaz Khan</title>
+  
+  <!-- SEO & Social Media Metadata -->
+  <meta name="title" content="Save the Date | Nikah Ceremony — Nasla &amp; Shahabaz Khan">
+  <meta name="description" content="With hearts full of joy and gratitude, we cordially invite you to join us with your family as we celebrate the Nikah Ceremony of Nasla &amp; Shahabaz Khan on Monday, 28 December 2026 at Diamond Auditorium, Puthuparambu.">
+  <meta name="theme-color" content="#FAF7F2">
+
+  <!-- Open Graph / WhatsApp / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nasla &amp; Shahabaz Khan Nikah Ceremony">
+  <meta property="og:title" content="Save the Date | Nikah Ceremony — Nasla &amp; Shahabaz Khan">
+  <meta property="og:description" content="We cordially invite you to celebrate the Nikah Ceremony of Nasla &amp; Shahabaz Khan • Monday, 28 December 2026 at Diamond Auditorium, Puthuparambu.">
+  <meta property="og:image" content="images/og_preview.jpg">
+  <meta property="og:image:secure_url" content="images/og_preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1344">
+  <meta property="og:image:height" content="756">
+  <meta property="og:image:alt" content="Save the Date | Nikah Ceremony — Nasla &amp; Shahabaz Khan">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Save the Date | Nikah Ceremony — Nasla &amp; Shahabaz Khan">
+  <meta name="twitter:description" content="We cordially invite you to celebrate the Nikah Ceremony of Nasla &amp; Shahabaz Khan • Monday, 28 December 2026 at Diamond Auditorium, Puthuparambu.">
+  <meta name="twitter:image" content="images/og_preview.jpg">
+
+  <!-- WhatsApp & Messaging Platform Thumbnail Link -->
+  <link rel="image_src" href="images/og_preview.jpg">
+
+  <!-- Google Fonts Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cover-locked">
+
+  <!-- =========================================================================
+       EXCLUSIVE OPENING SECTION (INITIAL SCREEN ONLY)
+       Exact visual design from reference image:
+       - Torn deckled paper background texture
+       - Interlocking N & S Monogram in warm taupe
+       - "NASLA   SHAHABAZ"
+       - Hairline divider with four-point star
+       - "بسم الله الرحمن الرحيم"
+       Smoothly DISSOLVES on click or scroll to reveal the invitation.
+       ========================================================================= -->
+  <div id="opening-cover" class="opening-cover" role="button" tabindex="0" aria-label="Tap or scroll anywhere to open Nikah invitation">
+    <div class="opening-card">
+      
+      <!-- Subtle Moving Sunlight Shadow & Soft Light Play -->
+      <div class="opening-sunlight-overlay" aria-hidden="true"></div>
+
+      <div class="opening-content">
+        
+        <!-- Interlocking N & S Monogram with Shimmer Glow -->
+        <div class="opening-monogram-wrapper" aria-label="Monogram N and S">
+          <div class="monogram-shimmer-glow" aria-hidden="true"></div>
+          <img src="images/monogram_ns.svg" alt="Monogram N and S" class="opening-monogram-img">
+        </div>
+
+        <!-- Names: NASLA   SHAHABAZ with expanding reveal -->
+        <h1 class="opening-names">
+          <span class="opening-name">NASLA</span>
+          <span class="opening-name-space">&nbsp;&nbsp;&nbsp;&nbsp;</span>
+          <span class="opening-name">SHAHABAZ</span>
+        </h1>
+
+        <!-- Fine Hairline Divider with Star Glint -->
+        <div class="opening-divider" aria-hidden="true">
+          <span class="opening-divider-line"></span>
+          <span class="opening-divider-star">✦</span>
+          <span class="opening-divider-line"></span>
+        </div>
+
+        <!-- Date: 28.12.2026 -->
+        <p class="opening-date">28.12.2026</p>
+
+        <!-- Sacred Marriage Dua: First half static, second half typewriter -->
+        <div class="opening-dua-wrapper">
+          <p class="opening-dua-text" lang="ar" dir="rtl">
+            <span class="dua-line-1">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</span>
+            <span class="dua-line-2"><span id="typewriter-dua"></span><span class="typewriter-cursor" aria-hidden="true">|</span></span>
+          </p>
+        </div>
+
+        <!-- Animated Elegant Tap/Scroll Invitation Hint -->
+        <div class="opening-tap-hint" aria-hidden="true">
+          <div class="hint-pulse-ring"></div>
+          <span class="hint-text">TAP OR SCROLL TO OPEN</span>
+          <svg class="hint-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Continuous Falling Burgundy Petals Canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Paper Texture Overlay -->
+  <div class="paper-texture-overlay" aria-hidden="true"></div>
+
+  <!-- Background Music Element (Autoplay Enabled with Playsinline) -->
+  <audio id="bg-audio" src="audio/khayaal-new-song-audio-music_Dbm1VNrP.mp3" preload="auto" autoplay loop playsinline></audio>
+
+  <!-- Floating Music Control (Bottom-Right) -->
+  <div class="music-control-wrapper">
+    <button id="music-btn" class="music-btn" aria-label="Toggle background music" title="Play / Pause Background Music">
+      <span class="music-icon-wrapper">
+        <svg class="music-icon music-note-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18V5l12-2v13"></path>
+          <circle cx="6" cy="18" r="3"></circle>
+          <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+        <span class="music-waves" aria-hidden="true">
+          <span class="wave-bar wave-1"></span>
+          <span class="wave-bar wave-2"></span>
+          <span class="wave-bar wave-3"></span>
+        </span>
+      </span>
+      <span class="music-btn-label">Music</span>
+    </button>
+  </div>
+
+  <!-- =========================================================================
+       MAIN CONTINUOUS NIKAH CEREMONY INVITATION EXPERIENCE
+       Revealed smoothly once opening cover dissolves.
+       ========================================================================= -->
+  <main class="invitation-container" id="invitation-container">
+    <div class="invitation-card">
+
+      <!-- ===================================================================
+           INVITATION MESSAGE SECTION (Revealed on dissolve)
+           =================================================================== -->
+      <section class="invitation-section section-invitation" id="invitation-section" aria-label="Invitation Message">
+        <div class="section-content invitation-content fade-in-up is-visible">
+          
+          <!-- Arabic Bismillah Calligraphy -->
+          <div class="bismillah-container" aria-label="Bismillah Calligraphy">
+            <img src="images/bismillah.svg" alt="Bismillah Calligraphy" class="bismillah-svg">
+          </div>
+
+          <!-- English Translation -->
+          <div class="bismillah-translation">
+            <p class="translation-line-1">In the Name of Allah</p>
+            <p class="translation-line-2">The Most Gracious &amp; The Most Merciful</p>
+          </div>
+
+          <!-- Floral Four-Petal Ornament Divider -->
+          <div class="floral-ornament-divider" aria-hidden="true">
+            <span class="divider-hairline"></span>
+            <svg class="floral-flourish" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 C12 7, 14 9, 18 9 C14 9, 12 11, 12 15 C12 11, 10 9, 6 9 C10 9, 12 7, 12 3 Z"/>
+              <circle cx="12" cy="9" r="1.2"/>
+              <circle cx="9" cy="12" r="1.2"/>
+              <circle cx="15" cy="12" r="1.2"/>
+              <circle cx="12" cy="15" r="1.2"/>
+            </svg>
+            <span class="divider-hairline"></span>
+          </div>
+
+          <!-- You Are Cordially Invited -->
+          <h2 class="invitation-heading">You Are Cordially Invited</h2>
+
+          <!-- Floral Four-Petal Ornament Divider -->
+          <div class="floral-ornament-divider" aria-hidden="true">
+            <span class="divider-hairline"></span>
+            <svg class="floral-flourish" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 C12 7, 14 9, 18 9 C14 9, 12 11, 12 15 C12 11, 10 9, 6 9 C10 9, 12 7, 12 3 Z"/>
+              <circle cx="12" cy="9" r="1.2"/>
+              <circle cx="9" cy="12" r="1.2"/>
+              <circle cx="15" cy="12" r="1.2"/>
+              <circle cx="12" cy="15" r="1.2"/>
+            </svg>
+            <span class="divider-hairline"></span>
+          </div>
+
+          <!-- Heartfelt Invitation Message -->
+          <p class="invitation-text">
+            With hearts full of joy and gratitude, we cordially invite you to join us with your family as we celebrate the wedding ceremony of our beloved ones. Your presence and prayers will make this special occasion truly memorable.
+          </p>
+
+          <!-- Welcome Note Callout -->
+          <div class="welcome-note-callout">
+            <span class="welcome-note-star" aria-hidden="true">✦</span>
+            <p class="welcome-note-text">“Kindly grace this occasion with your presence and duas”</p>
+          </div>
+
+          <!-- Scroll Guide Indicator to Couple Section -->
+          <div class="scroll-indicator" id="scroll-indicator-invitation" role="button" tabindex="0" aria-label="Scroll down to bride and groom">
+            <span class="scroll-text">SCROLL FOR DETAILS</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           BRIDE & GROOM CELEBRATION SECTION (Middle Page)
+           =================================================================== -->
+      <section class="invitation-section section-couple" id="couple-section" aria-label="Bride and Groom">
+        <div class="section-content couple-content fade-in-up is-visible">
+          
+          <!-- Quranic Marriage Blessing -->
+          <div class="couple-blessing-wrapper">
+            <p class="couple-quran-arabic" lang="ar" dir="rtl">
+              <span class="quran-line">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ</span>
+              <span class="quran-line">أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</span>
+            </p>
+            <p class="couple-quran-surah">(SURAH AR-RUM : 21)</p>
+            <p class="couple-quran-trans">“And He placed between you affection and mercy”</p>
+          </div>
+
+          <!-- Host Families Eyebrow -->
+          <div class="section-eyebrow-pill">
+            <span>✦</span>
+            <span>TOGETHER WITH OUR FAMILIES</span>
+            <span>✦</span>
+          </div>
+
+          <!-- Couple Names Container -->
+          <div class="couple-names-block">
+            <!-- Bride -->
+            <div class="couple-person bride-block">
+              <span class="couple-role-tag">BRIDE</span>
+              <h2 class="couple-name">Nasla</h2>
+            </div>
+
+            <!-- Elegant Gold Ampersand Divider -->
+            <div class="couple-ampersand-divider" aria-hidden="true">
+              <span class="couple-divider-line"></span>
+              <span class="couple-ampersand">&amp;</span>
+              <span class="couple-divider-line"></span>
+            </div>
+
+            <!-- Groom -->
+            <div class="couple-person groom-block">
+              <span class="couple-role-tag">GROOM</span>
+              <h2 class="couple-name">Shahabaz Khan</h2>
+            </div>
+          </div>
+
+          <!-- Nikah Date -->
+          <div class="couple-date-badge">
+            <p class="couple-date-text">MONDAY, 28 DECEMBER 2026</p>
+          </div>
+
+          <!-- Scroll Guide Indicator to Countdown -->
+          <div class="scroll-indicator" id="scroll-indicator-couple" role="button" tabindex="0" aria-label="Scroll down to countdown and celebrations">
+            <span class="scroll-text">SCROLL FOR DETAILS</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           LIVE COUNTDOWN SECTION
+           =================================================================== -->
+      <section class="invitation-section section-countdown" id="countdown-section" aria-label="Wedding Countdown">
+        <div class="section-content countdown-content fade-in-up">
+
+          <div class="section-eyebrow-pill">
+            <span>✦</span>
+            <span>THE SACRED MILESTONE APPROACHES</span>
+            <span>✦</span>
+          </div>
+
+          <h2 class="section-heading-serif">Counting Down to the Celebrations</h2>
+          <p class="section-subheading-tracked">Monday, 28 December 2026 • 10:00 AM – 3:00 PM</p>
+
+          <div class="countdown-grid" role="timer" aria-live="polite">
+            <div class="countdown-tile">
+              <div class="countdown-number" id="days">00</div>
+              <div class="countdown-label">Days</div>
+            </div>
+            <div class="countdown-tile">
+              <div class="countdown-number" id="hours">00</div>
+              <div class="countdown-label">Hours</div>
+            </div>
+            <div class="countdown-tile">
+              <div class="countdown-number" id="minutes">00</div>
+              <div class="countdown-label">Minutes</div>
+            </div>
+            <div class="countdown-tile">
+              <div class="countdown-number" id="seconds">00</div>
+              <div class="countdown-label">Seconds</div>
+            </div>
+          </div>
+
+          <!-- Floral Divider -->
+          <div class="floral-ornament-divider" aria-hidden="true">
+            <span class="divider-hairline"></span>
+            <svg class="floral-flourish" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 C12 7, 14 9, 18 9 C14 9, 12 11, 12 15 C12 11, 10 9, 6 9 C10 9, 12 7, 12 3 Z"/>
+            </svg>
+            <span class="divider-hairline"></span>
+          </div>
+
+          <!-- Scroll Guide Indicator to Programme -->
+          <div class="scroll-indicator" id="scroll-indicator-countdown" role="button" tabindex="0" aria-label="Scroll down to wedding programme">
+            <span class="scroll-text">ORDER OF CELEBRATIONS</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           THE WEDDING PROGRAMME TIMELINE SECTION
+           =================================================================== -->
+      <section class="invitation-section section-programme" id="programme-section" aria-label="Wedding Programme">
+        <div class="section-content programme-content fade-in-up">
+
+          <div class="section-eyebrow-pill">
+            <span>✦</span>
+            <span>ORDER OF CELEBRATIONS</span>
+            <span>✦</span>
+          </div>
+
+          <h2 class="section-heading-serif">The Wedding Programme</h2>
+          <p class="section-subheading-tracked">Celebration of love, faith &amp; togetherness</p>
+
+          <div class="programme-timeline">
+            <!-- Event 1: Nikah Ceremony -->
+            <div class="timeline-event-card">
+              <div class="timeline-node" aria-hidden="true">
+                <span class="node-dot"></span>
+              </div>
+              <div class="timeline-card-inner">
+                <div class="event-time-badge">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  <span>10:00 AM ONWARDS</span>
+                </div>
+                <span class="event-phase-tag">NIKAH CEREMONY</span>
+                <h3 class="event-couple-title">Nasla &amp; Shahabaz Khan</h3>
+                <p class="event-desc">The sacred matrimonial solemnization and prayers as two hearts unite in faith and grace.</p>
+                <div class="event-badge-location">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Diamond Auditorium, Puthuparambu</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event 2: Grand Celebration & Feast -->
+            <div class="timeline-event-card grand-event-card">
+              <div class="timeline-node grand-node" aria-hidden="true">
+                <span>✦</span>
+              </div>
+              <div class="timeline-card-inner grand-inner">
+                <div class="event-time-badge grand-time">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                  <span>10:00 AM – 3:00 PM</span>
+                </div>
+                <span class="shared-badge">GRAND CELEBRATION</span>
+                <h3 class="event-grand-title">RECEPTION &amp; FEAST</h3>
+                <p class="event-desc">Join our families and loved ones for celebratory feast, warm blessings, and cherished moments together.</p>
+                <div class="event-badge-location">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  <span>Diamond Auditorium, Puthuparambu</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scroll Guide Indicator to Scratch Card -->
+          <div class="scroll-indicator" id="scroll-indicator-programme" role="button" tabindex="0" aria-label="Scroll down to interactive scratch card">
+            <span class="scroll-text">INTERACTIVE REVEAL</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           INTERACTIVE SCRATCH TO REVEAL CARD SECTION
+           =================================================================== -->
+      <section class="invitation-section section-scratch" id="scratch-section" aria-label="Interactive Save The Date Scratch Card">
+        <div class="section-content scratch-content fade-in-up">
+
+          <div class="section-eyebrow-pill">
+            <span>✦</span>
+            <span>INTERACTIVE REVEAL</span>
+            <span>✦</span>
+          </div>
+
+          <h2 class="section-heading-serif">Save The Date</h2>
+          <p class="section-subheading-tracked">Scratch the gold foil seal below to unveil the wedding celebration</p>
+
+          <div class="scratch-card-wrapper">
+            <!-- Underneath Revealed Card -->
+            <div class="scratch-card-under">
+              <div class="scratch-monogram-badge">
+                <img src="images/monogram_ns.svg" alt="Nasla &amp; Shahabaz Khan Monogram" class="scratch-monogram-img">
+              </div>
+              <h3 class="scratch-date-text">Monday, 28 Dec 2026</h3>
+              <p class="scratch-time-text">10:00 AM – 3:00 PM</p>
+              <div class="scratch-venue-pill">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span>Diamond Auditorium, Puthuparambu</span>
+              </div>
+            </div>
+
+            <!-- Interactive Scratch Foil Canvas -->
+            <canvas id="scratch-canvas" class="scratch-canvas" aria-label="Scratch to reveal the wedding date"></canvas>
+          </div>
+
+          <button id="auto-reveal-btn" class="auto-reveal-link" type="button">Tap to auto-reveal date</button>
+
+          <!-- Scroll Guide Indicator to Venue & Details -->
+          <div class="scroll-indicator" id="scroll-indicator-scratch" role="button" tabindex="0" aria-label="Scroll down to venue and location">
+            <span class="scroll-text">VENUE &amp; DIRECTIONS</span>
+            <svg class="chevron-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           NIKAH CEREMONY DETAILS & VENUE SECTION
+           =================================================================== -->
+      <section class="invitation-section section-details" id="details-section" aria-label="Nikah Ceremony Details and Venue">
+        <div class="section-content details-content fade-in-up is-visible">
+          
+          <!-- Decorative Top Ornament -->
+          <div class="details-top-ornament" aria-hidden="true">
+            <svg class="floral-flourish" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 C12 7, 14 9, 18 9 C14 9, 12 11, 12 15 C12 11, 10 9, 6 9 C10 9, 12 7, 12 3 Z"/>
+            </svg>
+          </div>
+
+          <!-- Event Title -->
+          <h2 class="event-title">NIKAH CEREMONY</h2>
+
+          <!-- Date & Time -->
+          <div class="event-schedule">
+            <p class="event-date">Monday, 28 December 2026</p>
+            <p class="event-time">10:00 AM – 3:00 PM</p>
+          </div>
+
+          <!-- Decorative Middle Ornament -->
+          <div class="floral-ornament-divider" aria-hidden="true">
+            <span class="divider-hairline"></span>
+            <svg class="floral-flourish" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 3 C12 7, 14 9, 18 9 C14 9, 12 11, 12 15 C12 11, 10 9, 6 9 C10 9, 12 7, 12 3 Z"/>
+            </svg>
+            <span class="divider-hairline"></span>
+          </div>
+
+          <!-- Venue Title -->
+          <div class="venue-block">
+            <p class="venue-label">VENUE</p>
+            <h3 class="venue-name">DIAMOND AUDITORIUM</h3>
+            <p class="venue-address">Diamond Auditorium, Puthuparambu</p>
+          </div>
+
+          <!-- Location Card Container -->
+          <div class="location-card">
+            <div class="location-card-content">
+              <div class="location-pin-wrapper" aria-hidden="true">
+                <svg class="location-pin-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                </svg>
+              </div>
+              <div class="location-text-info">
+                <p class="location-venue-title">Diamond Auditorium</p>
+                <p class="location-venue-address">Puthuparambu</p>
+              </div>
+            </div>
+            
+            <a href="https://maps.app.goo.gl/NQZWzYXjLWhF5fy9A?g_st=ac" target="_blank" rel="noopener noreferrer" class="btn-view-location" aria-label="View Diamond Auditorium, Puthuparambu on Google Maps">
+              <span>VIEW LOCATION</span>
+              <svg class="btn-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Closing Dua & Actions -->
+          <div class="closing-dua-box">
+            <p class="closing-dua-quote">“May Allah bless this union with love, happiness, and peace throughout their lives.”</p>
+            <p class="closing-looking-forward">We Look Forward to Celebrating With You</p>
+          </div>
+
+          <!-- Action Buttons Group -->
+          <div class="details-actions-group">
+            <button id="add-to-calendar-btn" class="btn-calendar" type="button" aria-label="Add Nikah ceremony date to calendar">
+              <svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <span>Add to Calendar</span>
+            </button>
+
+            <button id="share-invite-btn" class="btn-share-invite" type="button" aria-label="Share invitation link">
+              <svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+              </svg>
+              <span>Share Invitation</span>
+            </button>
+
+            <button id="replay-cover-btn" class="btn-calendar" type="button" aria-label="Replay opening cover">
+              <svg class="calendar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+                <path d="M3 3v5h5"></path>
+              </svg>
+              <span>Replay Opening</span>
+            </button>
+          </div>
+
+          <!-- Family Warm Wishes Signature -->
+          <div class="nikah-footer-signature">
+            <p class="signature-text">With prayers &amp; warm regards from our families</p>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
