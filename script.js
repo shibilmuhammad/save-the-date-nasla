@@ -147,15 +147,9 @@ function initOpeningCover() {
       }
     }, 260);
 
-    // Softly start background music if not already playing
-    if (bgAudio && musicBtn && bgAudio.paused) {
-      bgAudio.volume = 0.55;
-      bgAudio.play()
-        .then(() => {
-          musicBtn.classList.add('playing');
-          musicBtn.setAttribute('aria-label', 'Pause background music');
-        })
-        .catch(() => {});
+    // Softly start background music if not already playing and not manually paused
+    if (typeof globalPlayAudio === 'function' && bgAudio && bgAudio.paused) {
+      globalPlayAudio(true);
     }
 
     // Cleanly remove cover and unlock normal scrolling ONLY after the dissolve transition has completely finished
@@ -583,6 +577,13 @@ function initMusicPlayer() {
   if (!musicBtn || !bgAudio) return;
 
   let hasStartedOnce = false;
+  let userManuallyPaused = false;
+
+  bgAudio.autoplay = true;
+  bgAudio.loop = true;
+  bgAudio.muted = false;
+  bgAudio.playsInline = true;
+  bgAudio.volume = 0.55;
 
   function updatePlayState(playing) {
     if (playing) {
@@ -594,7 +595,11 @@ function initMusicPlayer() {
     }
   }
 
-  function playAudio() {
+  function playAudio(respectUserPause = false) {
+    if (respectUserPause && userManuallyPaused) {
+      return Promise.resolve(false);
+    }
+    bgAudio.muted = false;
     bgAudio.volume = 0.55;
     if (!hasStartedOnce) {
       try {
@@ -622,6 +627,7 @@ function initMusicPlayer() {
   globalPlayAudio = playAudio;
 
   function pauseAudio() {
+    userManuallyPaused = true;
     bgAudio.pause();
     updatePlayState(false);
   }
@@ -630,7 +636,8 @@ function initMusicPlayer() {
     if (!bgAudio.paused) {
       pauseAudio();
     } else {
-      playAudio();
+      userManuallyPaused = false;
+      playAudio(false);
     }
   }
 
@@ -643,23 +650,43 @@ function initMusicPlayer() {
     toggleAudio();
   });
 
-  // 1. Immediately attempt autoplay on initial page load & window load
-  playAudio();
+  // 1. Immediately attempt autoplay on load, buffer readiness, and page show
+  try {
+    if (bgAudio.readyState === 0) {
+      bgAudio.load();
+    }
+  } catch (e) {}
+
+  playAudio(true);
+
+  bgAudio.addEventListener('canplay', () => {
+    if (bgAudio.paused) playAudio(true);
+  }, { once: true });
+
   window.addEventListener('load', () => {
-    if (bgAudio.paused) {
-      playAudio();
+    if (bgAudio.paused) playAudio(true);
+  });
+
+  window.addEventListener('pageshow', () => {
+    if (bgAudio.paused) playAudio(true);
+  });
+
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && bgAudio.paused && !userManuallyPaused && hasStartedOnce) {
+      playAudio(true);
     }
   });
 
   // 2. Seamless user interaction fallback:
-  // Modern browsers restrict unmuted sound until the user interacts with the page.
-  // The moment the user touches, scrolls, or clicks anywhere on the opening screen,
-  // we immediately start playing the music from the very beginning.
-  const interactionEvents = ['touchstart', 'touchend', 'pointerdown', 'mousedown', 'click', 'wheel', 'keydown', 'scroll'];
+  // Modern mobile/desktop browsers may block unmuted sound until the first user gesture.
+  // Start music synchronously on the first touch, click, scroll, or keypress anywhere on the page.
+  const interactionEvents = ['touchstart', 'touchend', 'pointerdown', 'pointerup', 'mousedown', 'click', 'wheel', 'keydown', 'scroll'];
 
-  function onFirstUserInteraction() {
+  function onFirstUserInteraction(e) {
+    if (userManuallyPaused) return;
+    if (e && e.target && e.target.closest && e.target.closest('#music-btn')) return;
     if (bgAudio.paused) {
-      playAudio();
+      playAudio(true);
     }
   }
 
